@@ -1,0 +1,1288 @@
+{
+  "generated_at": "2026-11-29T18:37:58",
+  "pepperstone_strategies_count": 24,
+  "benchmark_qqq": {
+    "cagr_pct": 19.49,
+    "max_dd_pct": 35.12,
+    "sharpe": 0.888,
+    "ret_2022_bear_pct": -33.22,
+    "ret_2020_covid_pct": -27.92
+  },
+  "modes": {
+    "A_ORIG": {
+      "mode": "A_ORIG",
+      "final_equity": 325013.94,
+      "tot_ret_pct": 3150.14,
+      "cagr_pct": 42.15,
+      "max_dd_pct": 10.74,
+      "sharpe": 2.668,
+      "sortino": 2.894,
+      "calmar": 3.924,
+      "n_trades": 1118,
+      "win_rate_pct": 64.76,
+      "pf": 2.779,
+      "corr_qqq": 0.599,
+      "ret_2022_bear_pct": 12.79,
+      "ret_2020_covid_pct": -3.98
+    },
+    "B_HYBRID_V4": {
+      "mode": "B_HYBRID_V4",
+      "final_equity": 118034.51,
+      "tot_ret_pct": 1080.35,
+      "cagr_pct": 28.33,
+      "max_dd_pct": 17.27,
+      "sharpe": 1.668,
+      "sortino": 1.678,
+      "calmar": 1.64,
+      "n_trades": 651,
+      "win_rate_pct": 50.08,
+      "pf": 1.804,
+      "corr_qqq": 0.563,
+      "ret_2022_bear_pct": 5.28,
+      "ret_2020_covid_pct": -14.05
+    },
+    "C_HYBRID_MACRO": {
+      "mode": "C_HYBRID_MACRO",
+      "final_equity": 85335.61,
+      "tot_ret_pct": 753.36,
+      "cagr_pct": 24.19,
+      "max_dd_pct": 17.27,
+      "sharpe": 1.482,
+      "sortino": 1.481,
+      "calmar": 1.401,
+      "n_trades": 651,
+      "win_rate_pct": 49.16,
+      "pf": 1.63,
+      "corr_qqq": 0.56,
+      "ret_2022_bear_pct": 7.08,
+      "ret_2020_covid_pct": -14.05
+    },
+    "D_ORIG_MACRO": {
+      "mode": "D_ORIG_MACRO",
+      "final_equity": 242290.17,
+      "tot_ret_pct": 2322.9,
+      "cagr_pct": 38.0,
+      "max_dd_pct": 10.74,
+      "sharpe": 2.614,
+      "sortino": 2.803,
+      "calmar": 3.537,
+      "n_trades": 1039,
+      "win_rate_pct": 64.39,
+      "pf": 2.7,
+      "corr_qqq": 0.569,
+      "ret_2022_bear_pct": 4.33,
+      "ret_2020_covid_pct": -3.98
+    }
+  },
+  "strategies": [
+    {
+      "uid": "075_YUM_LONG_YUM.US",
+      "symbol": "YUM",
+      "mt5_symbol": "YUM.US",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "YUM",
+      "asset_class": "EQUITY_US",
+      "quality_score": 149.89,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 2,
+        "name": "H5",
+        "exit_type": 0,
+        "hold": 5,
+        "sl": 0.0,
+        "tp": 0.0
+      },
+      "rule": "[LONG | H5] vol_rel <= 0.759 AND range_atr <= 1.768 AND close_pos <= 0.348 AND trend_dist <= -0.542",
+      "conditions": [
+        {
+          "idx": 0,
+          "op": "<=",
+          "threshold": 0.7595000267028809
+        },
+        {
+          "idx": 1,
+          "op": "<=",
+          "threshold": 1.7676000595092773
+        },
+        {
+          "idx": 2,
+          "op": "<=",
+          "threshold": 0.3481999933719635
+        },
+        {
+          "idx": 4,
+          "op": "<=",
+          "threshold": -0.5422999858856201
+        }
+      ],
+      "cost_bps": 6.0,
+      "oos1_start_date": "2016-09-21",
+      "n_oos": 41,
+      "pf_oos": 5.7403,
+      "sharpe_oos": 1.138,
+      "mtf_score": 3
+    },
+    {
+      "uid": "062_SNEX_LONG_SNEX.US",
+      "symbol": "SNEX",
+      "mt5_symbol": "SNEX.US",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "SNEX",
+      "asset_class": "EQUITY_US",
+      "quality_score": 145.62,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 1,
+        "name": "H3",
+        "exit_type": 0,
+        "hold": 3,
+        "sl": 0.0,
+        "tp": 0.0
+      },
+      "rule": "[LONG | H3] vol_rel >= 1.820 AND range_atr >= 0.472 AND close_pos <= 0.505 AND trend_dist <= -0.569",
+      "conditions": [
+        {
+          "idx": 0,
+          "op": ">=",
+          "threshold": 1.819700002670288
+        },
+        {
+          "idx": 1,
+          "op": ">=",
+          "threshold": 0.4717999994754791
+        },
+        {
+          "idx": 2,
+          "op": "<=",
+          "threshold": 0.505299985408783
+        },
+        {
+          "idx": 4,
+          "op": "<=",
+          "threshold": -0.5694000124931335
+        }
+      ],
+      "cost_bps": 6.0,
+      "oos1_start_date": "2016-09-21",
+      "n_oos": 40,
+      "pf_oos": 4.9497,
+      "sharpe_oos": 0.984,
+      "mtf_score": 1
+    },
+    {
+      "uid": "070_WTW_LONG_WTW.US",
+      "symbol": "WTW",
+      "mt5_symbol": "WTW.US",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "WTW",
+      "asset_class": "EQUITY_US",
+      "quality_score": 143.08,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 2,
+        "name": "H5",
+        "exit_type": 0,
+        "hold": 5,
+        "sl": 0.0,
+        "tp": 0.0
+      },
+      "rule": "[LONG | H5] vol_rel >= 1.552 AND range_atr <= 2.003 AND close_pos >= 0.175 AND ext_z <= -0.128 AND trend_dist <= -0.559",
+      "conditions": [
+        {
+          "idx": 0,
+          "op": ">=",
+          "threshold": 1.5520999431610107
+        },
+        {
+          "idx": 1,
+          "op": "<=",
+          "threshold": 2.003200054168701
+        },
+        {
+          "idx": 2,
+          "op": ">=",
+          "threshold": 0.17479999363422394
+        },
+        {
+          "idx": 3,
+          "op": "<=",
+          "threshold": -0.12839999794960022
+        },
+        {
+          "idx": 4,
+          "op": "<=",
+          "threshold": -0.5587999820709229
+        }
+      ],
+      "cost_bps": 6.0,
+      "oos1_start_date": "2016-09-21",
+      "n_oos": 32,
+      "pf_oos": 4.9236,
+      "sharpe_oos": 0.916,
+      "mtf_score": 3
+    },
+    {
+      "uid": "016_D_LONG_D.US",
+      "symbol": "D",
+      "mt5_symbol": "D.US",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "D",
+      "asset_class": "EQUITY_US",
+      "quality_score": 141.67,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 1,
+        "name": "H3",
+        "exit_type": 0,
+        "hold": 3,
+        "sl": 0.0,
+        "tp": 0.0
+      },
+      "rule": "[LONG | H3] vol_rel <= 0.698 AND range_atr <= 0.814 AND ext_z <= -0.158 AND trend_dist <= 1.044",
+      "conditions": [
+        {
+          "idx": 0,
+          "op": "<=",
+          "threshold": 0.6977999806404114
+        },
+        {
+          "idx": 1,
+          "op": "<=",
+          "threshold": 0.8136000037193298
+        },
+        {
+          "idx": 3,
+          "op": "<=",
+          "threshold": -0.1574999988079071
+        },
+        {
+          "idx": 4,
+          "op": "<=",
+          "threshold": 1.0439000129699707
+        }
+      ],
+      "cost_bps": 6.0,
+      "oos1_start_date": "2016-09-21",
+      "n_oos": 42,
+      "pf_oos": 4.6399,
+      "sharpe_oos": 1.074,
+      "mtf_score": 2
+    },
+    {
+      "uid": "057_ROKU_LONG_ROKU.US",
+      "symbol": "ROKU",
+      "mt5_symbol": "ROKU.US",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "ROKU",
+      "asset_class": "EQUITY_US",
+      "quality_score": 136.87,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 0,
+        "name": "H1",
+        "exit_type": 0,
+        "hold": 1,
+        "sl": 0.0,
+        "tp": 0.0
+      },
+      "rule": "[LONG | H1] vol_rel <= 0.710 AND close_pos <= 0.352 AND ext_z >= -0.185",
+      "conditions": [
+        {
+          "idx": 0,
+          "op": "<=",
+          "threshold": 0.710099995136261
+        },
+        {
+          "idx": 2,
+          "op": "<=",
+          "threshold": 0.351500004529953
+        },
+        {
+          "idx": 3,
+          "op": ">=",
+          "threshold": -0.18449999392032623
+        }
+      ],
+      "cost_bps": 6.0,
+      "oos1_start_date": "2022-11-16",
+      "n_oos": 45,
+      "pf_oos": 3.8186,
+      "sharpe_oos": 1.369,
+      "mtf_score": 2
+    },
+    {
+      "uid": "047_MET_LONG_MET.US",
+      "symbol": "MET",
+      "mt5_symbol": "MET.US",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "MET",
+      "asset_class": "EQUITY_US",
+      "quality_score": 135.38,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 3,
+        "name": "H10",
+        "exit_type": 0,
+        "hold": 10,
+        "sl": 0.0,
+        "tp": 0.0
+      },
+      "rule": "[LONG | H10] range_atr <= 0.738 AND ext_z <= -0.132 AND trend_dist <= -0.427",
+      "conditions": [
+        {
+          "idx": 1,
+          "op": "<=",
+          "threshold": 0.7383999824523926
+        },
+        {
+          "idx": 3,
+          "op": "<=",
+          "threshold": -0.1316000074148178
+        },
+        {
+          "idx": 4,
+          "op": "<=",
+          "threshold": -0.42739999294281006
+        }
+      ],
+      "cost_bps": 6.0,
+      "oos1_start_date": "2016-09-21",
+      "n_oos": 59,
+      "pf_oos": 3.9753,
+      "sharpe_oos": 1.03,
+      "mtf_score": 3
+    },
+    {
+      "uid": "002_^FTSE_LONG_UK100",
+      "symbol": "^FTSE",
+      "mt5_symbol": "UK100",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "UK100",
+      "asset_class": "INDEX",
+      "quality_score": 127.89,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 3,
+        "name": "H10",
+        "exit_type": 0,
+        "hold": 10,
+        "sl": 0.0,
+        "tp": 0.0
+      },
+      "rule": "[LONG | H10] range_atr >= 1.203 AND close_pos >= 0.578 AND ext_z >= -0.581 AND trend_dist <= -0.100",
+      "conditions": [
+        {
+          "idx": 1,
+          "op": ">=",
+          "threshold": 1.2028000354766846
+        },
+        {
+          "idx": 2,
+          "op": ">=",
+          "threshold": 0.578499972820282
+        },
+        {
+          "idx": 3,
+          "op": ">=",
+          "threshold": -0.5807999968528748
+        },
+        {
+          "idx": 4,
+          "op": "<=",
+          "threshold": -0.10000000149011612
+        }
+      ],
+      "cost_bps": 4.0,
+      "oos1_start_date": "2016-09-23",
+      "n_oos": 38,
+      "pf_oos": 4.0055,
+      "sharpe_oos": 0.86,
+      "mtf_score": 3
+    },
+    {
+      "uid": "046_MCK_LONG_MCK.US",
+      "symbol": "MCK",
+      "mt5_symbol": "MCK.US",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "MCK",
+      "asset_class": "EQUITY_US",
+      "quality_score": 127.68,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 2,
+        "name": "H5",
+        "exit_type": 0,
+        "hold": 5,
+        "sl": 0.0,
+        "tp": 0.0
+      },
+      "rule": "[LONG | H5] vol_rel >= 0.724 AND range_atr <= 1.933 AND close_pos >= 0.155 AND ext_z <= -0.975",
+      "conditions": [
+        {
+          "idx": 0,
+          "op": ">=",
+          "threshold": 0.7240999937057495
+        },
+        {
+          "idx": 1,
+          "op": "<=",
+          "threshold": 1.9328999519348145
+        },
+        {
+          "idx": 2,
+          "op": ">=",
+          "threshold": 0.15489999949932098
+        },
+        {
+          "idx": 3,
+          "op": "<=",
+          "threshold": -0.9747999906539917
+        }
+      ],
+      "cost_bps": 6.0,
+      "oos1_start_date": "2016-09-21",
+      "n_oos": 44,
+      "pf_oos": 3.9627,
+      "sharpe_oos": 0.875,
+      "mtf_score": 3
+    },
+    {
+      "uid": "010_ASML_LONG_ASML.US",
+      "symbol": "ASML",
+      "mt5_symbol": "ASML.US",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "ASML",
+      "asset_class": "EQUITY_US",
+      "quality_score": 125.44,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 3,
+        "name": "H10",
+        "exit_type": 0,
+        "hold": 10,
+        "sl": 0.0,
+        "tp": 0.0
+      },
+      "rule": "[LONG | H10] range_atr >= 1.035 AND close_pos >= 0.428 AND trend_dist <= 1.271",
+      "conditions": [
+        {
+          "idx": 1,
+          "op": ">=",
+          "threshold": 1.0351999998092651
+        },
+        {
+          "idx": 2,
+          "op": ">=",
+          "threshold": 0.42829999327659607
+        },
+        {
+          "idx": 4,
+          "op": "<=",
+          "threshold": 1.2705999612808228
+        }
+      ],
+      "cost_bps": 6.0,
+      "oos1_start_date": "2016-09-21",
+      "n_oos": 61,
+      "pf_oos": 3.4112,
+      "sharpe_oos": 0.961,
+      "mtf_score": 3
+    },
+    {
+      "uid": "011_BLK_LONG_BLK.US",
+      "symbol": "BLK",
+      "mt5_symbol": "BLK.US",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "BLK",
+      "asset_class": "EQUITY_US",
+      "quality_score": 123.55,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 1,
+        "name": "H3",
+        "exit_type": 0,
+        "hold": 3,
+        "sl": 0.0,
+        "tp": 0.0
+      },
+      "rule": "[LONG | H3] vol_rel <= 0.767 AND range_atr >= 0.779 AND close_pos <= 0.157 AND ext_z <= 0.925",
+      "conditions": [
+        {
+          "idx": 0,
+          "op": "<=",
+          "threshold": 0.7674000263214111
+        },
+        {
+          "idx": 1,
+          "op": ">=",
+          "threshold": 0.7788000106811523
+        },
+        {
+          "idx": 2,
+          "op": "<=",
+          "threshold": 0.156700000166893
+        },
+        {
+          "idx": 3,
+          "op": "<=",
+          "threshold": 0.9253000020980835
+        }
+      ],
+      "cost_bps": 6.0,
+      "oos1_start_date": "2016-09-21",
+      "n_oos": 45,
+      "pf_oos": 3.3207,
+      "sharpe_oos": 0.962,
+      "mtf_score": 1
+    },
+    {
+      "uid": "065_TRV_LONG_TRV.US",
+      "symbol": "TRV",
+      "mt5_symbol": "TRV.US",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "TRV",
+      "asset_class": "EQUITY_US",
+      "quality_score": 123.32,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 2,
+        "name": "H5",
+        "exit_type": 0,
+        "hold": 5,
+        "sl": 0.0,
+        "tp": 0.0
+      },
+      "rule": "[LONG | H5] vol_rel <= 1.507 AND range_atr >= 1.517 AND trend_dist <= 0.033",
+      "conditions": [
+        {
+          "idx": 0,
+          "op": "<=",
+          "threshold": 1.5068000555038452
+        },
+        {
+          "idx": 1,
+          "op": ">=",
+          "threshold": 1.5168999433517456
+        },
+        {
+          "idx": 4,
+          "op": "<=",
+          "threshold": 0.032999999821186066
+        }
+      ],
+      "cost_bps": 6.0,
+      "oos1_start_date": "2016-09-21",
+      "n_oos": 43,
+      "pf_oos": 3.6907,
+      "sharpe_oos": 0.835,
+      "mtf_score": 3
+    },
+    {
+      "uid": "033_HSIC_LONG_HSIC.US",
+      "symbol": "HSIC",
+      "mt5_symbol": "HSIC.US",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "HSIC",
+      "asset_class": "EQUITY_US",
+      "quality_score": 121.15,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 3,
+        "name": "H10",
+        "exit_type": 0,
+        "hold": 10,
+        "sl": 0.0,
+        "tp": 0.0
+      },
+      "rule": "[LONG | H10] vol_rel <= 0.744 AND close_pos <= 0.326 AND trend_dist <= 1.547",
+      "conditions": [
+        {
+          "idx": 0,
+          "op": "<=",
+          "threshold": 0.7437999844551086
+        },
+        {
+          "idx": 2,
+          "op": "<=",
+          "threshold": 0.3262999951839447
+        },
+        {
+          "idx": 4,
+          "op": "<=",
+          "threshold": 1.5471999645233154
+        }
+      ],
+      "cost_bps": 6.0,
+      "oos1_start_date": "2016-09-21",
+      "n_oos": 94,
+      "pf_oos": 2.7919,
+      "sharpe_oos": 1.034,
+      "mtf_score": 3
+    },
+    {
+      "uid": "022_ESS_LONG_ESS.US",
+      "symbol": "ESS",
+      "mt5_symbol": "ESS.US",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "ESS",
+      "asset_class": "EQUITY_US",
+      "quality_score": 120.25,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 3,
+        "name": "H10",
+        "exit_type": 0,
+        "hold": 10,
+        "sl": 0.0,
+        "tp": 0.0
+      },
+      "rule": "[LONG | H10] vol_rel <= 0.933 AND range_atr >= 0.852 AND close_pos <= 0.573 AND ext_z <= 0.060 AND trend_dist <= 0.516",
+      "conditions": [
+        {
+          "idx": 0,
+          "op": "<=",
+          "threshold": 0.9330999851226807
+        },
+        {
+          "idx": 1,
+          "op": ">=",
+          "threshold": 0.8515999913215637
+        },
+        {
+          "idx": 2,
+          "op": "<=",
+          "threshold": 0.5728999972343445
+        },
+        {
+          "idx": 3,
+          "op": "<=",
+          "threshold": 0.06030000001192093
+        },
+        {
+          "idx": 4,
+          "op": "<=",
+          "threshold": 0.5163000226020813
+        }
+      ],
+      "cost_bps": 6.0,
+      "oos1_start_date": "2016-09-21",
+      "n_oos": 74,
+      "pf_oos": 3.0548,
+      "sharpe_oos": 0.997,
+      "mtf_score": 3
+    },
+    {
+      "uid": "049_MHK_LONG_MHK.US",
+      "symbol": "MHK",
+      "mt5_symbol": "MHK.US",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "MHK",
+      "asset_class": "EQUITY_US",
+      "quality_score": 119.11,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 2,
+        "name": "H5",
+        "exit_type": 0,
+        "hold": 5,
+        "sl": 0.0,
+        "tp": 0.0
+      },
+      "rule": "[LONG | H5] vol_rel <= 1.892 AND range_atr >= 1.495 AND close_pos >= 0.520 AND ext_z <= 1.669 AND trend_dist >= -1.635",
+      "conditions": [
+        {
+          "idx": 0,
+          "op": "<=",
+          "threshold": 1.8924000263214111
+        },
+        {
+          "idx": 1,
+          "op": ">=",
+          "threshold": 1.4950000047683716
+        },
+        {
+          "idx": 2,
+          "op": ">=",
+          "threshold": 0.5200999975204468
+        },
+        {
+          "idx": 3,
+          "op": "<=",
+          "threshold": 1.6689000129699707
+        },
+        {
+          "idx": 4,
+          "op": ">=",
+          "threshold": -1.6354000568389893
+        }
+      ],
+      "cost_bps": 6.0,
+      "oos1_start_date": "2016-09-21",
+      "n_oos": 47,
+      "pf_oos": 3.316,
+      "sharpe_oos": 0.892,
+      "mtf_score": 3
+    },
+    {
+      "uid": "034_HSY_LONG_HSY.US",
+      "symbol": "HSY",
+      "mt5_symbol": "HSY.US",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "HSY",
+      "asset_class": "EQUITY_US",
+      "quality_score": 117.86,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 7,
+        "name": "ATR_2.0_3.5_H15",
+        "exit_type": 1,
+        "hold": 15,
+        "sl": 2.0,
+        "tp": 3.5
+      },
+      "rule": "[LONG | ATR_2.0_3.5_H15] range_atr >= 1.171 AND close_pos <= 0.220 AND ext_z <= -0.681",
+      "conditions": [
+        {
+          "idx": 1,
+          "op": ">=",
+          "threshold": 1.1711000204086304
+        },
+        {
+          "idx": 2,
+          "op": "<=",
+          "threshold": 0.22030000388622284
+        },
+        {
+          "idx": 3,
+          "op": "<=",
+          "threshold": -0.6808000206947327
+        }
+      ],
+      "cost_bps": 6.0,
+      "oos1_start_date": "2016-09-21",
+      "n_oos": 41,
+      "pf_oos": 3.1549,
+      "sharpe_oos": 0.911,
+      "mtf_score": 1
+    },
+    {
+      "uid": "032_HL_SHORT_HL.US",
+      "symbol": "HL",
+      "mt5_symbol": "HL.US",
+      "inverse_mt5": false,
+      "exec_direction": "SELL",
+      "proxy_group": "HL",
+      "asset_class": "EQUITY_US",
+      "quality_score": 116.75,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "SHORT",
+      "exit_profile": {
+        "id": 0,
+        "name": "H1",
+        "exit_type": 0,
+        "hold": 1,
+        "sl": 0.0,
+        "tp": 0.0
+      },
+      "rule": "[SHORT | H1] vol_rel >= 0.582 AND close_pos >= 0.764 AND ext_z <= -0.605",
+      "conditions": [
+        {
+          "idx": 0,
+          "op": ">=",
+          "threshold": 0.5819000005722046
+        },
+        {
+          "idx": 2,
+          "op": ">=",
+          "threshold": 0.7642999887466431
+        },
+        {
+          "idx": 3,
+          "op": "<=",
+          "threshold": -0.6046000123023987
+        }
+      ],
+      "cost_bps": 6.0,
+      "oos1_start_date": "2016-09-21",
+      "n_oos": 53,
+      "pf_oos": 2.9874,
+      "sharpe_oos": 0.892,
+      "mtf_score": 1
+    },
+    {
+      "uid": "044_LIN_LONG_LIN.US",
+      "symbol": "LIN",
+      "mt5_symbol": "LIN.US",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "LIN",
+      "asset_class": "EQUITY_US",
+      "quality_score": 116.36,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 3,
+        "name": "H10",
+        "exit_type": 0,
+        "hold": 10,
+        "sl": 0.0,
+        "tp": 0.0
+      },
+      "rule": "[LONG | H10] vol_rel <= 1.157 AND range_atr >= 0.827 AND ext_z <= -0.271 AND trend_dist <= 1.407",
+      "conditions": [
+        {
+          "idx": 0,
+          "op": "<=",
+          "threshold": 1.1572999954223633
+        },
+        {
+          "idx": 1,
+          "op": ">=",
+          "threshold": 0.8274000287055969
+        },
+        {
+          "idx": 3,
+          "op": "<=",
+          "threshold": -0.2712000012397766
+        },
+        {
+          "idx": 4,
+          "op": "<=",
+          "threshold": 1.4067000150680542
+        }
+      ],
+      "cost_bps": 6.0,
+      "oos1_start_date": "2016-09-21",
+      "n_oos": 78,
+      "pf_oos": 2.8234,
+      "sharpe_oos": 0.909,
+      "mtf_score": 3
+    },
+    {
+      "uid": "048_META_LONG_META.US",
+      "symbol": "META",
+      "mt5_symbol": "META.US",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "META",
+      "asset_class": "EQUITY_US",
+      "quality_score": 111.96,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 3,
+        "name": "H10",
+        "exit_type": 0,
+        "hold": 10,
+        "sl": 0.0,
+        "tp": 0.0
+      },
+      "rule": "[LONG | H10] vol_rel <= 0.938 AND range_atr <= 0.784 AND close_pos >= 0.372 AND ext_z <= -0.190",
+      "conditions": [
+        {
+          "idx": 0,
+          "op": "<=",
+          "threshold": 0.9383000135421753
+        },
+        {
+          "idx": 1,
+          "op": "<=",
+          "threshold": 0.7840999960899353
+        },
+        {
+          "idx": 2,
+          "op": ">=",
+          "threshold": 0.3720000088214874
+        },
+        {
+          "idx": 3,
+          "op": "<=",
+          "threshold": -0.18979999423027039
+        }
+      ],
+      "cost_bps": 6.0,
+      "oos1_start_date": "2020-06-30",
+      "n_oos": 54,
+      "pf_oos": 2.6104,
+      "sharpe_oos": 0.916,
+      "mtf_score": 1
+    },
+    {
+      "uid": "061_SLV_LONG_XAGUSD",
+      "symbol": "SLV",
+      "mt5_symbol": "XAGUSD",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "SILVER",
+      "asset_class": "INDEX_ETF",
+      "quality_score": 111.15,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 2,
+        "name": "H5",
+        "exit_type": 0,
+        "hold": 5,
+        "sl": 0.0,
+        "tp": 0.0
+      },
+      "rule": "[LONG | H5] vol_rel >= 0.824 AND range_atr <= 0.608 AND close_pos >= 0.426 AND ext_z >= -1.217",
+      "conditions": [
+        {
+          "idx": 0,
+          "op": ">=",
+          "threshold": 0.8238000273704529
+        },
+        {
+          "idx": 1,
+          "op": "<=",
+          "threshold": 0.6080999970436096
+        },
+        {
+          "idx": 2,
+          "op": ">=",
+          "threshold": 0.4262000024318695
+        },
+        {
+          "idx": 3,
+          "op": ">=",
+          "threshold": -1.2166999578475952
+        }
+      ],
+      "cost_bps": 4.0,
+      "oos1_start_date": "2017-10-06",
+      "n_oos": 109,
+      "pf_oos": 2.4029,
+      "sharpe_oos": 1.045,
+      "mtf_score": 2
+    },
+    {
+      "uid": "030_GILD_LONG_GILD.US",
+      "symbol": "GILD",
+      "mt5_symbol": "GILD.US",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "GILD",
+      "asset_class": "EQUITY_US",
+      "quality_score": 109.75,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 3,
+        "name": "H10",
+        "exit_type": 0,
+        "hold": 10,
+        "sl": 0.0,
+        "tp": 0.0
+      },
+      "rule": "[LONG | H10] vol_rel >= 0.983 AND range_atr <= 1.141 AND ext_z <= -0.637",
+      "conditions": [
+        {
+          "idx": 0,
+          "op": ">=",
+          "threshold": 0.9832000136375427
+        },
+        {
+          "idx": 1,
+          "op": "<=",
+          "threshold": 1.1411000490188599
+        },
+        {
+          "idx": 3,
+          "op": "<=",
+          "threshold": -0.637499988079071
+        }
+      ],
+      "cost_bps": 6.0,
+      "oos1_start_date": "2016-09-21",
+      "n_oos": 66,
+      "pf_oos": 2.6463,
+      "sharpe_oos": 0.817,
+      "mtf_score": 3
+    },
+    {
+      "uid": "014_CHRW_LONG_CHRW.US",
+      "symbol": "CHRW",
+      "mt5_symbol": "CHRW.US",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "CHRW",
+      "asset_class": "EQUITY_US",
+      "quality_score": 109.23,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 5,
+        "name": "ATR_1.5_2.5_H12",
+        "exit_type": 1,
+        "hold": 12,
+        "sl": 1.5,
+        "tp": 2.5
+      },
+      "rule": "[LONG | ATR_1.5_2.5_H12] vol_rel <= 1.531 AND range_atr <= 1.321 AND close_pos >= 0.252 AND ext_z <= -0.058 AND trend_dist <= -1.494",
+      "conditions": [
+        {
+          "idx": 0,
+          "op": "<=",
+          "threshold": 1.5305999517440796
+        },
+        {
+          "idx": 1,
+          "op": "<=",
+          "threshold": 1.3208999633789062
+        },
+        {
+          "idx": 2,
+          "op": ">=",
+          "threshold": 0.2524000108242035
+        },
+        {
+          "idx": 3,
+          "op": "<=",
+          "threshold": -0.05770000070333481
+        },
+        {
+          "idx": 4,
+          "op": "<=",
+          "threshold": -1.4938000440597534
+        }
+      ],
+      "cost_bps": 6.0,
+      "oos1_start_date": "2016-09-21",
+      "n_oos": 61,
+      "pf_oos": 2.5006,
+      "sharpe_oos": 0.852,
+      "mtf_score": 3
+    },
+    {
+      "uid": "035_HUM_LONG_HUM.US",
+      "symbol": "HUM",
+      "mt5_symbol": "HUM.US",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "HUM",
+      "asset_class": "EQUITY_US",
+      "quality_score": 109.03,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 6,
+        "name": "ATR_1.5_3.0_H15",
+        "exit_type": 1,
+        "hold": 15,
+        "sl": 1.5,
+        "tp": 3.0
+      },
+      "rule": "[LONG | ATR_1.5_3.0_H15] vol_rel <= 1.980 AND range_atr <= 0.553 AND close_pos <= 0.248 AND ext_z >= -0.884 AND trend_dist >= -2.444",
+      "conditions": [
+        {
+          "idx": 0,
+          "op": "<=",
+          "threshold": 1.9797999858856201
+        },
+        {
+          "idx": 1,
+          "op": "<=",
+          "threshold": 0.5526000261306763
+        },
+        {
+          "idx": 2,
+          "op": "<=",
+          "threshold": 0.24770000576972961
+        },
+        {
+          "idx": 3,
+          "op": ">=",
+          "threshold": -0.8837000131607056
+        },
+        {
+          "idx": 4,
+          "op": ">=",
+          "threshold": -2.443700075149536
+        }
+      ],
+      "cost_bps": 6.0,
+      "oos1_start_date": "2016-09-21",
+      "n_oos": 48,
+      "pf_oos": 2.4025,
+      "sharpe_oos": 0.901,
+      "mtf_score": 2
+    },
+    {
+      "uid": "066_UHS_LONG_UHS.US",
+      "symbol": "UHS",
+      "mt5_symbol": "UHS.US",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "UHS",
+      "asset_class": "EQUITY_US",
+      "quality_score": 108.98,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 7,
+        "name": "ATR_2.0_3.5_H15",
+        "exit_type": 1,
+        "hold": 15,
+        "sl": 2.0,
+        "tp": 3.5
+      },
+      "rule": "[LONG | ATR_2.0_3.5_H15] vol_rel >= 1.574 AND range_atr <= 2.138 AND close_pos >= 0.773 AND ext_z >= -2.576",
+      "conditions": [
+        {
+          "idx": 0,
+          "op": ">=",
+          "threshold": 1.573699951171875
+        },
+        {
+          "idx": 1,
+          "op": "<=",
+          "threshold": 2.1382999420166016
+        },
+        {
+          "idx": 2,
+          "op": ">=",
+          "threshold": 0.7734000086784363
+        },
+        {
+          "idx": 3,
+          "op": ">=",
+          "threshold": -2.5764000415802
+        }
+      ],
+      "cost_bps": 6.0,
+      "oos1_start_date": "2016-09-21",
+      "n_oos": 38,
+      "pf_oos": 2.698,
+      "sharpe_oos": 0.804,
+      "mtf_score": 1
+    },
+    {
+      "uid": "050_NDSN_LONG_NDSN.US",
+      "symbol": "NDSN",
+      "mt5_symbol": "NDSN.US",
+      "inverse_mt5": false,
+      "exec_direction": "BUY",
+      "proxy_group": "NDSN",
+      "asset_class": "EQUITY_US",
+      "quality_score": 108.5,
+      "cycle": 0,
+      "snooping_tier": "FASE1",
+      "core_selected": true,
+      "direction": "LONG",
+      "exit_profile": {
+        "id": 7,
+        "name": "ATR_2.0_3.5_H15",
+        "exit_type": 1,
+        "hold": 15,
+        "sl": 2.0,
+        "tp": 3.5
+      },
+      "rule": "[LONG | ATR_2.0_3.5_H15] vol_rel <= 2.523 AND range_atr <= 0.973 AND close_pos <= 0.142 AND trend_dist <= 1.069",
+      "conditions": [
+        {
+          "idx": 0,
+          "op": "<=",
+          "threshold": 2.5230000019073486
+        },
+        {
+          "idx": 1,
+          "op": "<=",
+          "threshold": 0.9732999801635742
+        },
+        {
+          "idx": 2,
+          "op": "<=",
+          "threshold": 0.14190000295639038
+        },
+        {
+          "idx": 4,
+          "op": "<=",
+          "threshold": 1.069000005722046
+        }
+      ],
+      "cost_bps": 6.0,
+      "oos1_start_date": "2016-09-21",
+      "n_oos": 67,
+      "pf_oos": 2.3601,
+      "sharpe_oos": 0.95,
+      "mtf_score": 2
+    }
+  ]
+}
